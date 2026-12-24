@@ -1,0 +1,72 @@
+city,state,district,block,station,lat,lon,date,depth,distanceKm
+hyderabad,Telangana,Hyderabad,Amberpet,Malakpet,17.37168,78.49473,2026-01-10,3.15,1.7
+hyderabad,Telangana,Hyderabad,Himayathnagar,Bagh Lingampally,17.40052,78.50014,2026-01-10,5.7,2.2
+hyderabad,Telangana,Hyderabad,Musheerabad,Dd Colony,17.40228,78.51988,2026-01-10,3.55,4.0
+hyderabad,Telangana,Hyderabad,Secunderabad,Bansilalpet,17.43056,78.49333,2026-01-10,5.37,5.1
+hyderabad,Telangana,Hyderabad,Musheerabad,Osmania University,17.41916,78.52968,2026-01-10,4.83,5.9
+hyderabad,Telangana,Hyderabad,Bandlaguda,Falaknama,17.33452,78.46822,2026-01-10,13.8,6.0
+hyderabad,Telangana,Ranga Reddy,Saroornagar,Saroor Nagar,17.35822,78.53596,2026-01-10,11.4,6.0
+hyderabad,Telangana,Ranga Reddy,Balapur,Karmanghat,17.34033,78.52489,2026-01-10,3.2,6.4
+delhi,Delhi,New Delhi,Chanakyapuri,Shram Shakti Bhawan,28.615,77.21222,2026-01-10,4.58,0.3
+delhi,Delhi,New Delhi,Chanakyapuri,Shram Shakti Bhawan,28.61528,77.2125,2026-01-10,4.54,0.4
+delhi,Delhi,New Delhi,Chanakyapuri,Nehru Park,28.60611,77.21,2026-01-10,14.15,0.9
+delhi,Delhi,New Delhi,Chanakyapuri,India Gate,28.6125,77.225,2026-01-10,8.09,1.6
+delhi,Delhi,New Delhi,Chanakyapuri,Agrasen Ki Baoli,28.62699,77.22589,2026-01-10,14.92,2.2
+delhi,Delhi,New Delhi,Chanakyapuri,Birla Mandir,28.63194,77.19861,2026-01-10,3.28,2.2
+delhi,Delhi,New Delhi,Chanakyapuri,Shanti Path,28.59667,77.19,2026-01-10,16.71,2.7
+delhi,Delhi,New Delhi,Chanakyapuri,Lodhi Garden,28.59167,77.22056,2026-01-10,6.7,2.7
+rajahmundry,Andhra Pradesh,East Godavari,Rajahmundry Urban,Rajahmundry,17.0129,81.7828,2026-01-10,3.74,1.0
+rajahmundry,Andhra Pradesh,East Godavari,Rajahmundry Urban,Rajahmundry,16.9915,81.7776,2026-01-10,2.69,1.8
+rajahmundry,Andhra Pradesh,East Godavari,Rajahmundry Urban,Swarajyanagar,16.9726,81.7851,2026-01-10,0.95,3.6
+rajahmundry,Andhra Pradesh,East Godavari,Kovvur,Kovvur,17.0036,81.7416,2026-01-10,1.22,4.8
+rajahmundry,Andhra Pradesh,East Godavari,Rajahmundry Rural,Kolamuru,17.0595,81.8051,2026-01-10,3.29,6.4
+rajahmundry,Andhra Pradesh,East Godavari,Rajahmundry Rural,Dowalaiswaram,16.9392,81.7866,2026-01-10,9.62,7.3
+rajahmundry,Andhra Pradesh,East Godavari,Kovvur,Seethampeta,16.92992,81.72161,2026-01-10,1.12,10.9
+rajahmundry,Andhra Pradesh,East Godavari,Nidadavole,Goparam,16.916,81.6972,2026-01-10,2.74,13.8
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Visakhapatnam (U),Kancherapalem,17.73902,83.26686,2026-01-10,6.3,7.7
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Visakhapatnam(Rural),Kotaveedhi,17.6901,83.2919,2026-01-10,4.33,7.7
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Pendurthi,Appanapalem,17.7744,83.2236,2026-01-10,2.06,9.7
+visakhapatnam,Andhra Pradesh,Anakapalli,Paravada,Dharmarayudupeta,17.7799,83.2159,2026-01-10,4.5,10.3
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Visakhapatnam (U),Pithapuram,17.71698,83.32689,2026-01-10,5.68,11.9
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Visakhapatnam (U),Lawson'S Bay,17.73279,83.34171,2026-01-10,2.68,14.0
+visakhapatnam,Andhra Pradesh,Anakapalli,Sabbavaram,Sabbavaram,17.7921,83.1299,2026-01-10,3.45,15.0
+visakhapatnam,Andhra Pradesh,Visakhapatnam,Pendurthi,Pendurti,17.82347,83.20844,2026-01-10,1.5,15.2
+vijayawada,Andhra Pradesh,Ntr,Vijayawada Urban,Srinivas Nagar,16.51058,80.6695,2026-01-10,8.25,2.3
+vijayawada,Andhra Pradesh,Ntr,Vijayawada Urban,Fraserpeta,16.53553,80.61578,2026-01-10,7.7,4.8
+vijayawada,Andhra Pradesh,Ntr,Vijayawada Rural,Rayanapadu,16.56825,80.57525,2026-01-10,7.98,10.4
+vijayawada,Andhra Pradesh,Guntur,Thullur,Mandhadam,16.51444,80.53159,2026-01-10,1.34,12.4
+vijayawada,Andhra Pradesh,Guntur,Mangalagiri,Mangalagiri,16.42514,80.55836,2026-01-10,1.25,13.1
+vijayawada,Andhra Pradesh,Ntr,Vijayawada Rural,Guntupalli,16.58325,80.54881,2026-01-10,2.92,13.6
+vijayawada,Andhra Pradesh,Krishna,Gannavaram,Bahu Balendruni Gudem,16.57149,80.79161,2026-01-10,0.61,17.0
+vijayawada,Andhra Pradesh,Bapatla,Cherukupalle,Yemminenivaripalem,16.35167,80.665,2026-01-10,7.55,17.3
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Vasanthnagara,12.9928,77.5961,2026-01-10,1.0,2.3
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Basavanagudi,12.9486,77.5719,2026-01-10,3.8,3.6
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Ulsoor,12.9819,77.6292,2026-01-10,3.02,3.9
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Malleswaram,13.0042,77.5725,2026-01-10,3.65,4.3
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Bangalore,12.9442,77.5583,2026-01-10,2.39,5.0
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Byrasandra,12.9181,77.5847,2026-01-10,2.3,6.1
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Chennamankere Achkattu,12.9283,77.5564,2026-01-10,2.6,6.4
+bengaluru,Karnataka,Bengaluru Urban,Bangalore City,Jigani,12.9111,77.5678,2026-01-10,2.65,7.4
+chennai,Tamil Nadu,Chennai,Chennai,Purasawalkam,13.0833,80.2708,2026-01-10,1.0,0.0
+chennai,Tamil Nadu,Chennai,Chennai,Perambur,13.1,80.25,2026-01-10,1.06,3.0
+chennai,Tamil Nadu,Chennai,Chennai,Triplicane,13.0556,80.2814,2026-01-10,3.42,3.2
+chennai,Tamil Nadu,Chennai,Chennai,Vada Agaram,13.0667,80.2278,2026-01-10,4.74,5.0
+chennai,Tamil Nadu,Chennai,Chennai,Mylapore,13.025,80.2583,2026-01-10,2.0,6.6
+chennai,Tamil Nadu,Chennai,Chennai,Mylapore,13.0192,80.2678,2026-01-10,1.42,7.1
+chennai,Tamil Nadu,Chennai,Chennai,Kodambakkam,13.0417,80.2083,2026-01-10,1.77,8.2
+chennai,Tamil Nadu,Chennai,Chennai,Saidapet,13.0222,80.225,2026-01-10,0.78,8.4
+mumbai,Maharashtra,Mumbai,Mumbai,Mahim,19.025,72.84444,2026-01-10,4.5,6.6
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),A.M.C. Colony,19.13528,72.88722,2026-01-10,0.1,6.7
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Amboli,19.1325,72.83916,2026-01-10,4.3,7.4
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Trombay,19.0325,72.94806,2026-01-10,3.9,8.9
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Film City-Habale Pada,19.16306,72.88805,2026-01-10,1.6,9.7
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Varsowa,19.13889,72.80695,2026-01-10,4.5,10.2
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Goregaon,19.16556,72.8575,2026-01-10,3.0,10.2
+mumbai,Maharashtra,Mumbai Suburban,Mumbai (Suburban),Madh,19.14167,72.78972,2026-01-10,0.7,11.7
+tirupati,Andhra Pradesh,Tirupati,Tirupati (Urban),Tirupati(U),13.64248,79.42151,2026-01-10,1.42,1.6
+tirupati,Andhra Pradesh,Tirupati,Tirupati (Rural),Cherlapalle,13.60598,79.36149,2026-01-10,1.75,6.7
+tirupati,Andhra Pradesh,Tirupati,Ramachandrapuram,Balijepalli,13.52126,79.38071,2026-01-10,0.58,12.6
+tirupati,Andhra Pradesh,Tirupati,Renigunta,Guthuvaripalli,13.6514,79.5425,2026-01-10,2.6,13.6
+tirupati,Andhra Pradesh,Tirupati,Chandragiri,Mungilipattu,13.56087,79.24931,2026-01-10,3.4,19.8
+tirupati,Andhra Pradesh,Tirupati,Yerpedu,Erpedu,13.69716,79.59404,2026-01-10,3.7,20.4
+tirupati,Andhra Pradesh,Chittoor,Karvetinagar,Karvetnagar,13.42624,79.45314,2026-01-10,3.62,22.7

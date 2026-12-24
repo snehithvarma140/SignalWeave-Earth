@@ -1,0 +1,801 @@
+{
+  "hyderabad": [
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Amberpet",
+      "station": "Malakpet",
+      "lat": 17.37168,
+      "lon": 78.49473,
+      "date": "2026-01-10",
+      "depth": 3.15,
+      "distanceKm": 1.7
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Himayathnagar",
+      "station": "Bagh Lingampally",
+      "lat": 17.40052,
+      "lon": 78.50014,
+      "date": "2026-01-10",
+      "depth": 5.7,
+      "distanceKm": 2.2
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Musheerabad",
+      "station": "Dd Colony",
+      "lat": 17.40228,
+      "lon": 78.51988,
+      "date": "2026-01-10",
+      "depth": 3.55,
+      "distanceKm": 4.0
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Secunderabad",
+      "station": "Bansilalpet",
+      "lat": 17.43056,
+      "lon": 78.49333,
+      "date": "2026-01-10",
+      "depth": 5.37,
+      "distanceKm": 5.1
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Musheerabad",
+      "station": "Osmania University",
+      "lat": 17.41916,
+      "lon": 78.52968,
+      "date": "2026-01-10",
+      "depth": 4.83,
+      "distanceKm": 5.9
+    },
+    {
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "block": "Bandlaguda",
+      "station": "Falaknama",
+      "lat": 17.33452,
+      "lon": 78.46822,
+      "date": "2026-01-10",
+      "depth": 13.8,
+      "distanceKm": 6.0
+    },
+    {
+      "state": "Telangana",
+      "district": "Ranga Reddy",
+      "block": "Saroornagar",
+      "station": "Saroor Nagar",
+      "lat": 17.35822,
+      "lon": 78.53596,
+      "date": "2026-01-10",
+      "depth": 11.4,
+      "distanceKm": 6.0
+    },
+    {
+      "state": "Telangana",
+      "district": "Ranga Reddy",
+      "block": "Balapur",
+      "station": "Karmanghat",
+      "lat": 17.34033,
+      "lon": 78.52489,
+      "date": "2026-01-10",
+      "depth": 3.2,
+      "distanceKm": 6.4
+    }
+  ],
+  "delhi": [
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Shram Shakti Bhawan",
+      "lat": 28.615,
+      "lon": 77.21222,
+      "date": "2026-01-10",
+      "depth": 4.58,
+      "distanceKm": 0.3
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Shram Shakti Bhawan",
+      "lat": 28.61528,
+      "lon": 77.2125,
+      "date": "2026-01-10",
+      "depth": 4.54,
+      "distanceKm": 0.4
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Nehru Park",
+      "lat": 28.60611,
+      "lon": 77.21,
+      "date": "2026-01-10",
+      "depth": 14.15,
+      "distanceKm": 0.9
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "India Gate",
+      "lat": 28.6125,
+      "lon": 77.225,
+      "date": "2026-01-10",
+      "depth": 8.09,
+      "distanceKm": 1.6
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Agrasen Ki Baoli",
+      "lat": 28.62699,
+      "lon": 77.22589,
+      "date": "2026-01-10",
+      "depth": 14.92,
+      "distanceKm": 2.2
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Birla Mandir",
+      "lat": 28.63194,
+      "lon": 77.19861,
+      "date": "2026-01-10",
+      "depth": 3.28,
+      "distanceKm": 2.2
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Shanti Path",
+      "lat": 28.59667,
+      "lon": 77.19,
+      "date": "2026-01-10",
+      "depth": 16.71,
+      "distanceKm": 2.7
+    },
+    {
+      "state": "Delhi",
+      "district": "New Delhi",
+      "block": "Chanakyapuri",
+      "station": "Lodhi Garden",
+      "lat": 28.59167,
+      "lon": 77.22056,
+      "date": "2026-01-10",
+      "depth": 6.7,
+      "distanceKm": 2.7
+    }
+  ],
+  "rajahmundry": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Rajahmundry Urban",
+      "station": "Rajahmundry",
+      "lat": 17.0129,
+      "lon": 81.7828,
+      "date": "2026-01-10",
+      "depth": 3.74,
+      "distanceKm": 1.0
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Rajahmundry Urban",
+      "station": "Rajahmundry",
+      "lat": 16.9915,
+      "lon": 81.7776,
+      "date": "2026-01-10",
+      "depth": 2.69,
+      "distanceKm": 1.8
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Rajahmundry Urban",
+      "station": "Swarajyanagar",
+      "lat": 16.9726,
+      "lon": 81.7851,
+      "date": "2026-01-10",
+      "depth": 0.95,
+      "distanceKm": 3.6
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Kovvur",
+      "station": "Kovvur",
+      "lat": 17.0036,
+      "lon": 81.7416,
+      "date": "2026-01-10",
+      "depth": 1.22,
+      "distanceKm": 4.8
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Rajahmundry Rural",
+      "station": "Kolamuru",
+      "lat": 17.0595,
+      "lon": 81.8051,
+      "date": "2026-01-10",
+      "depth": 3.29,
+      "distanceKm": 6.4
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Rajahmundry Rural",
+      "station": "Dowalaiswaram",
+      "lat": 16.9392,
+      "lon": 81.7866,
+      "date": "2026-01-10",
+      "depth": 9.62,
+      "distanceKm": 7.3
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Kovvur",
+      "station": "Seethampeta",
+      "lat": 16.92992,
+      "lon": 81.72161,
+      "date": "2026-01-10",
+      "depth": 1.12,
+      "distanceKm": 10.9
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "East Godavari",
+      "block": "Nidadavole",
+      "station": "Goparam",
+      "lat": 16.916,
+      "lon": 81.6972,
+      "date": "2026-01-10",
+      "depth": 2.74,
+      "distanceKm": 13.8
+    }
+  ],
+  "visakhapatnam": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Visakhapatnam (U)",
+      "station": "Kancherapalem",
+      "lat": 17.73902,
+      "lon": 83.26686,
+      "date": "2026-01-10",
+      "depth": 6.3,
+      "distanceKm": 7.7
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Visakhapatnam(Rural)",
+      "station": "Kotaveedhi",
+      "lat": 17.6901,
+      "lon": 83.2919,
+      "date": "2026-01-10",
+      "depth": 4.33,
+      "distanceKm": 7.7
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Pendurthi",
+      "station": "Appanapalem",
+      "lat": 17.7744,
+      "lon": 83.2236,
+      "date": "2026-01-10",
+      "depth": 2.06,
+      "distanceKm": 9.7
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Anakapalli",
+      "block": "Paravada",
+      "station": "Dharmarayudupeta",
+      "lat": 17.7799,
+      "lon": 83.2159,
+      "date": "2026-01-10",
+      "depth": 4.5,
+      "distanceKm": 10.3
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Visakhapatnam (U)",
+      "station": "Pithapuram",
+      "lat": 17.71698,
+      "lon": 83.32689,
+      "date": "2026-01-10",
+      "depth": 5.68,
+      "distanceKm": 11.9
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Visakhapatnam (U)",
+      "station": "Lawson'S Bay",
+      "lat": 17.73279,
+      "lon": 83.34171,
+      "date": "2026-01-10",
+      "depth": 2.68,
+      "distanceKm": 14.0
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Anakapalli",
+      "block": "Sabbavaram",
+      "station": "Sabbavaram",
+      "lat": 17.7921,
+      "lon": 83.1299,
+      "date": "2026-01-10",
+      "depth": 3.45,
+      "distanceKm": 15.0
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Visakhapatnam",
+      "block": "Pendurthi",
+      "station": "Pendurti",
+      "lat": 17.82347,
+      "lon": 83.20844,
+      "date": "2026-01-10",
+      "depth": 1.5,
+      "distanceKm": 15.2
+    }
+  ],
+  "vijayawada": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Ntr",
+      "block": "Vijayawada Urban",
+      "station": "Srinivas Nagar",
+      "lat": 16.51058,
+      "lon": 80.6695,
+      "date": "2026-01-10",
+      "depth": 8.25,
+      "distanceKm": 2.3
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Ntr",
+      "block": "Vijayawada Urban",
+      "station": "Fraserpeta",
+      "lat": 16.53553,
+      "lon": 80.61578,
+      "date": "2026-01-10",
+      "depth": 7.7,
+      "distanceKm": 4.8
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Ntr",
+      "block": "Vijayawada Rural",
+      "station": "Rayanapadu",
+      "lat": 16.56825,
+      "lon": 80.57525,
+      "date": "2026-01-10",
+      "depth": 7.98,
+      "distanceKm": 10.4
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Guntur",
+      "block": "Thullur",
+      "station": "Mandhadam",
+      "lat": 16.51444,
+      "lon": 80.53159,
+      "date": "2026-01-10",
+      "depth": 1.34,
+      "distanceKm": 12.4
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Guntur",
+      "block": "Mangalagiri",
+      "station": "Mangalagiri",
+      "lat": 16.42514,
+      "lon": 80.55836,
+      "date": "2026-01-10",
+      "depth": 1.25,
+      "distanceKm": 13.1
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Ntr",
+      "block": "Vijayawada Rural",
+      "station": "Guntupalli",
+      "lat": 16.58325,
+      "lon": 80.54881,
+      "date": "2026-01-10",
+      "depth": 2.92,
+      "distanceKm": 13.6
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Krishna",
+      "block": "Gannavaram",
+      "station": "Bahu Balendruni Gudem",
+      "lat": 16.57149,
+      "lon": 80.79161,
+      "date": "2026-01-10",
+      "depth": 0.61,
+      "distanceKm": 17.0
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Bapatla",
+      "block": "Cherukupalle",
+      "station": "Yemminenivaripalem",
+      "lat": 16.35167,
+      "lon": 80.665,
+      "date": "2026-01-10",
+      "depth": 7.55,
+      "distanceKm": 17.3
+    }
+  ],
+  "bengaluru": [
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Vasanthnagara",
+      "lat": 12.9928,
+      "lon": 77.5961,
+      "date": "2026-01-10",
+      "depth": 1.0,
+      "distanceKm": 2.3
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Basavanagudi",
+      "lat": 12.9486,
+      "lon": 77.5719,
+      "date": "2026-01-10",
+      "depth": 3.8,
+      "distanceKm": 3.6
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Ulsoor",
+      "lat": 12.9819,
+      "lon": 77.6292,
+      "date": "2026-01-10",
+      "depth": 3.02,
+      "distanceKm": 3.9
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Malleswaram",
+      "lat": 13.0042,
+      "lon": 77.5725,
+      "date": "2026-01-10",
+      "depth": 3.65,
+      "distanceKm": 4.3
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Bangalore",
+      "lat": 12.9442,
+      "lon": 77.5583,
+      "date": "2026-01-10",
+      "depth": 2.39,
+      "distanceKm": 5.0
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Byrasandra",
+      "lat": 12.9181,
+      "lon": 77.5847,
+      "date": "2026-01-10",
+      "depth": 2.3,
+      "distanceKm": 6.1
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Chennamankere Achkattu",
+      "lat": 12.9283,
+      "lon": 77.5564,
+      "date": "2026-01-10",
+      "depth": 2.6,
+      "distanceKm": 6.4
+    },
+    {
+      "state": "Karnataka",
+      "district": "Bengaluru Urban",
+      "block": "Bangalore City",
+      "station": "Jigani",
+      "lat": 12.9111,
+      "lon": 77.5678,
+      "date": "2026-01-10",
+      "depth": 2.65,
+      "distanceKm": 7.4
+    }
+  ],
+  "chennai": [
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Purasawalkam",
+      "lat": 13.0833,
+      "lon": 80.2708,
+      "date": "2026-01-10",
+      "depth": 1.0,
+      "distanceKm": 0.0
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Perambur",
+      "lat": 13.1,
+      "lon": 80.25,
+      "date": "2026-01-10",
+      "depth": 1.06,
+      "distanceKm": 3.0
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Triplicane",
+      "lat": 13.0556,
+      "lon": 80.2814,
+      "date": "2026-01-10",
+      "depth": 3.42,
+      "distanceKm": 3.2
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Vada Agaram",
+      "lat": 13.0667,
+      "lon": 80.2278,
+      "date": "2026-01-10",
+      "depth": 4.74,
+      "distanceKm": 5.0
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Mylapore",
+      "lat": 13.025,
+      "lon": 80.2583,
+      "date": "2026-01-10",
+      "depth": 2.0,
+      "distanceKm": 6.6
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Mylapore",
+      "lat": 13.0192,
+      "lon": 80.2678,
+      "date": "2026-01-10",
+      "depth": 1.42,
+      "distanceKm": 7.1
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Kodambakkam",
+      "lat": 13.0417,
+      "lon": 80.2083,
+      "date": "2026-01-10",
+      "depth": 1.77,
+      "distanceKm": 8.2
+    },
+    {
+      "state": "Tamil Nadu",
+      "district": "Chennai",
+      "block": "Chennai",
+      "station": "Saidapet",
+      "lat": 13.0222,
+      "lon": 80.225,
+      "date": "2026-01-10",
+      "depth": 0.78,
+      "distanceKm": 8.4
+    }
+  ],
+  "mumbai": [
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai",
+      "block": "Mumbai",
+      "station": "Mahim",
+      "lat": 19.025,
+      "lon": 72.84444,
+      "date": "2026-01-10",
+      "depth": 4.5,
+      "distanceKm": 6.6
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "A.M.C. Colony",
+      "lat": 19.13528,
+      "lon": 72.88722,
+      "date": "2026-01-10",
+      "depth": 0.1,
+      "distanceKm": 6.7
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Amboli",
+      "lat": 19.1325,
+      "lon": 72.83916,
+      "date": "2026-01-10",
+      "depth": 4.3,
+      "distanceKm": 7.4
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Trombay",
+      "lat": 19.0325,
+      "lon": 72.94806,
+      "date": "2026-01-10",
+      "depth": 3.9,
+      "distanceKm": 8.9
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Film City-Habale Pada",
+      "lat": 19.16306,
+      "lon": 72.88805,
+      "date": "2026-01-10",
+      "depth": 1.6,
+      "distanceKm": 9.7
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Varsowa",
+      "lat": 19.13889,
+      "lon": 72.80695,
+      "date": "2026-01-10",
+      "depth": 4.5,
+      "distanceKm": 10.2
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Goregaon",
+      "lat": 19.16556,
+      "lon": 72.8575,
+      "date": "2026-01-10",
+      "depth": 3.0,
+      "distanceKm": 10.2
+    },
+    {
+      "state": "Maharashtra",
+      "district": "Mumbai Suburban",
+      "block": "Mumbai (Suburban)",
+      "station": "Madh",
+      "lat": 19.14167,
+      "lon": 72.78972,
+      "date": "2026-01-10",
+      "depth": 0.7,
+      "distanceKm": 11.7
+    }
+  ],
+  "tirupati": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Tirupati (Urban)",
+      "station": "Tirupati(U)",
+      "lat": 13.64248,
+      "lon": 79.42151,
+      "date": "2026-01-10",
+      "depth": 1.42,
+      "distanceKm": 1.6
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Tirupati (Rural)",
+      "station": "Cherlapalle",
+      "lat": 13.60598,
+      "lon": 79.36149,
+      "date": "2026-01-10",
+      "depth": 1.75,
+      "distanceKm": 6.7
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Ramachandrapuram",
+      "station": "Balijepalli",
+      "lat": 13.52126,
+      "lon": 79.38071,
+      "date": "2026-01-10",
+      "depth": 0.58,
+      "distanceKm": 12.6
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Renigunta",
+      "station": "Guthuvaripalli",
+      "lat": 13.6514,
+      "lon": 79.5425,
+      "date": "2026-01-10",
+      "depth": 2.6,
+      "distanceKm": 13.6
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Chandragiri",
+      "station": "Mungilipattu",
+      "lat": 13.56087,
+      "lon": 79.24931,
+      "date": "2026-01-10",
+      "depth": 3.4,
+      "distanceKm": 19.8
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Tirupati",
+      "block": "Yerpedu",
+      "station": "Erpedu",
+      "lat": 13.69716,
+      "lon": 79.59404,
+      "date": "2026-01-10",
+      "depth": 3.7,
+      "distanceKm": 20.4
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "Chittoor",
+      "block": "Karvetinagar",
+      "station": "Karvetnagar",
+      "lat": 13.42624,
+      "lon": 79.45314,
+      "date": "2026-01-10",
+      "depth": 3.62,
+      "distanceKm": 22.7
+    }
+  ]
+}
