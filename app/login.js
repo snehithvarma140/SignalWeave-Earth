@@ -6,7 +6,7 @@ export function Login({onEnter}){
  const [mode,setMode]=useState('signin'),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[show,setShow]=useState(false),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[leaving,setLeaving]=useState(false);
  const enter=()=>{setLeaving(true);setTimeout(onEnter,620)};
  async function submit(e){e.preventDefault();setMessage('');if(!supabase){setMessage('Account sign-in is not configured yet. Explore the public dashboard instead.');return;}setBusy(true);
- try{const res=mode==='signin'?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password});
+ try{const res=mode==='signin'?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin}});
  if(res.error)throw res.error;
  if(res.data.session)enter();else setMessage('Check your email to verify your account before signing in.');
  }catch(err){setMessage(err.message||'Unable to sign in. Try again.');}finally{setBusy(false);}}

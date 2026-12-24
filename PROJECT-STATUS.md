@@ -1,5 +1,5 @@
 # SignalWeave Earth — implementation checkpoint
-Build: Next.js production build successful. Automated tests: 9/9.
+Build: Next.js production build successful. Automated tests: 11/11.
 Live Hyderabad endpoint smoke test returned weather, air quality, seasonal forecasts; invalid city returns HTTP 400.
 
 Implemented:
@@ -15,7 +15,7 @@ Implemented:
 Not yet production-ready:
 - Initial GitHub source push completed.
 - Dedicated Supabase project provisioned and schema applied; anonymous table reads blocked, RLS enabled, security advisor reported no findings. Full sign-up/login and authenticated report-persistence test still pending.
-- Automatic environmental forecast indicators and local TF-IDF report clustering implemented; external news ingestion and advanced semantic model integration remain future improvements.
+- Automatic environmental forecast indicators and local TF-IDF report clustering implemented; GDELT candidate headline ingestion added with graceful failure (live provider currently unavailable); external advanced semantic model remains optional.
 - Full browser interaction and mobile QA, final README and Vercel deployment remain.
 
 Run locally: npm ci; npm run dev; visit localhost:3000.
