@@ -4,7 +4,7 @@ Live Hyderabad endpoint smoke test returned weather, air quality, seasonal forec
 
 Implemented:
 - Original animated login UI with rain, clouds, layered globe, and wind transition.
-- Supabase email/password account integration (requires configured project).
+- Supabase email/password registration, sign-in, password recovery and sign-out; free dedicated project configured locally.
 - Nine-city weather, five-day modeled air quality and monthly ECMWF climate outlook.
 - CGWB 2025 district/territory groundwater baselines for six supported cities.
 - Transparent water resource-extraction scenario calculator.
@@ -14,7 +14,7 @@ Implemented:
 
 Not yet production-ready:
 - Initial GitHub source push completed.
-- Dedicated Supabase project provisioned and schema applied; anonymous table reads blocked, RLS enabled, security advisor reported no findings. Full sign-up/login and authenticated report-persistence test still pending.
+- Dedicated Supabase project provisioned and schema applied; anonymous table reads blocked, RLS enabled, security advisor reported no findings. Invalid sign-in correctly rejected. Full verified-account signup and report-persistence test still pending.
 - Automatic environmental forecast indicators and local TF-IDF report clustering implemented; GDELT candidate headline ingestion added with graceful failure (live provider currently unavailable); external advanced semantic model remains optional.
 - Full browser interaction and mobile QA, final README and Vercel deployment remain.
 

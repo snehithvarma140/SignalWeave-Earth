@@ -9,7 +9,7 @@ A city-level environmental intelligence and early-warning web application. It co
 - CGWB 2025 groundwater baselines for six city-associated districts/territories, with explicitly assumption-based annual water stress scenarios.
 - Live environmental watch indicators; sourced report entry, deduplication, keyword grouping, seven-day comparison, unsupervised TF-IDF/cosine text clustering.
 - GDELT public news candidate headline feed, with graceful unavailability handling.
-- Supabase email/password account integration and per-user report data isolation.
+- Supabase email/password registration, sign-in, password recovery, sign-out and per-user report data isolation; report removal.
 
 ## Run locally
 
