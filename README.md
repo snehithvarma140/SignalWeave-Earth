@@ -21,6 +21,10 @@ Screenshots are from the tested local production build; values are dated model o
 - GDELT public news candidate headline feed, with graceful unavailability handling.
 - Supabase email/password registration, sign-in, password recovery, sign-out and per-user report data isolation; report removal.
 
+## Public prototype access
+
+Sign in with `abc123@gmail.com` / `abc_123` for a public, session-only prototype workspace. This pair is intentionally public; it is not a Supabase account, and it does not grant access to private data. Regular email/password registration and per-user storage remain separate.
+
 ## Architecture
 
 See [architecture and methodology](docs/ARCHITECTURE.md). The application uses lightweight CSS animations and wind transitions, a Next.js frontend and API handlers, Supabase Auth plus row-level-secured reports, and local text clustering.
@@ -66,7 +70,7 @@ npm test
 npm run build
 ```
 
-The automated tests (14 passing) cover data URL construction, official baseline consistency, water scenario accounting, deduplication, source-count rules, TF-IDF grouping, automatic indicator handling, and news metadata normalization. A headless Chromium smoke test passed the login page, guest dashboard, climate and air pages, water scenario, report creation/removal and password recovery view, including mobile overflow checks and no page errors. Production launch still requires verified-account signup/sign-in/persistence and deployed-browser verification. GDELT returned a service error during integration testing; the app correctly displays an unavailable state instead of fabricated headlines.
+The automated tests cover data URL construction, official baseline consistency, water scenario accounting, deduplication, source-count rules, TF-IDF grouping, automatic indicator handling, and news metadata normalization. A headless Chromium smoke test passed the login page, guest dashboard, climate and air pages, water scenario, report creation/removal and password recovery view, including mobile overflow checks and no page errors. Production is hosted at https://signalweave-earth.vercel.app. Verified personal-account signup/sign-in/persistence still requires live email verification. GDELT returned a service error during integration testing; the app correctly displays an unavailable state instead of fabricated headlines.
 
 ### Optional browser smoke test
 

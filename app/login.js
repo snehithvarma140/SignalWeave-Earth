@@ -1,11 +1,12 @@
 'use client';
 import {useState} from 'react';
 import {supabase} from '../lib/auth';
+import {isPrototypeEmail,isPrototypeLogin,PROTOTYPE_EMAIL,PROTOTYPE_PASSWORD} from '../lib/prototype.mjs';
 const particles=Array.from({length:40},(_,i)=>({left:(i*29.3)%100+'%',delay:-(i%13)*.71+'s',duration:1.45+(i%7)*.21+'s',height:35+(i%5)*12+'px',opacity:.16+(i%4)*.12}));
 export function Login({onEnter}){
  const [mode,setMode]=useState('signin'),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[show,setShow]=useState(false),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[leaving,setLeaving]=useState(false);
  const enter=()=>{setLeaving(true);setTimeout(onEnter,620)};
- async function submit(e){e.preventDefault();setMessage('');if(!supabase){setMessage('Account sign-in is not configured yet. Explore the public dashboard instead.');return;}setBusy(true);
+ async function submit(e){e.preventDefault();setMessage('');if(isPrototypeEmail(email)){if(mode!=='signin'){setMessage('This email is reserved for the public prototype. Use your own email for a personal account.');return;}if(!isPrototypeLogin(email,password)){setMessage('Incorrect prototype password.');return;}enter();return;}if(!supabase){setMessage('Account sign-in is not configured yet. Explore the public dashboard instead.');return;}setBusy(true);
  try{if(mode==='reset'){const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:window.location.origin});if(error)throw error;setMessage('If an account exists, check your email for a recovery link.');return;}const res=mode==='signin'?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin}});
  if(res.error)throw res.error;
  if(res.data.session)enter();else setMessage('Check your email to verify your account before signing in.');
@@ -31,12 +32,13 @@ export function Login({onEnter}){
     <div className="card-top"><span className="mini-icon">✳</span><span className="small-label">YOUR ENVIRONMENTAL COMMAND CENTER</span></div>
     <h2>{mode==='signin'?'Welcome back.':mode==='reset'?'Reset your password.':'Join the network.'}</h2>
     <p className="muted">{mode==='signin'?'Sign in to your personal intelligence workspace.':mode==='reset'?'Get an email link to securely reset your password.':'Create your account and start tracking your city.'}</p>
-    {!supabase&&<div className="setup-note">Account setup is pending. You can explore the public dashboard without signing in.</div>}
+    {mode==='signin'&&<div className="setup-note"><strong>Public prototype access</strong><br/>Email: {PROTOTYPE_EMAIL}<br/>Password: {PROTOTYPE_PASSWORD}<br/>No verification required. Reports are session-only, not saved to a private account.</div>}
+    {!supabase&&<div className="setup-note">Personal accounts are unavailable. Prototype and public dashboard access are available.</div>}
     <form onSubmit={submit}>
-     <label htmlFor="email">Email address</label><input id="email" autoComplete="email" type="email" placeholder="you@example.com" value={email} onChange={e=>setEmail(e.target.value)} required disabled={!supabase}/>
-     {mode!=='reset'&&<><label htmlFor="password">Password</label><div className="password-wrap"><input id="password" autoComplete={mode==='signin'?'current-password':'new-password'} type={show?'text':'password'} placeholder="Enter your password" value={password} onChange={e=>setPassword(e.target.value)} minLength={mode==='signup'?8:1} required disabled={!supabase}/><button type="button" className="show-pass" onClick={()=>setShow(!show)} aria-label={show?'Hide password':'Show password'} disabled={!supabase}>{show?'Hide':'Show'}</button></div></>}
+     <label htmlFor="email">Email address</label><input id="email" autoComplete="email" type="email" placeholder="you@example.com" value={email} onChange={e=>setEmail(e.target.value)} required disabled={!supabase&&mode!=='signin'}/>
+     {mode!=='reset'&&<><label htmlFor="password">Password</label><div className="password-wrap"><input id="password" autoComplete={mode==='signin'?'current-password':'new-password'} type={show?'text':'password'} placeholder="Enter your password" value={password} onChange={e=>setPassword(e.target.value)} minLength={mode==='signup'?8:1} required disabled={!supabase&&mode!=='signin'}/><button type="button" className="show-pass" onClick={()=>setShow(!show)} aria-label={show?'Hide password':'Show password'} disabled={!supabase&&mode!=='signin'}>{show?'Hide':'Show'}</button></div></>}
      {message&&<p className="form-message" role="status">{message}</p>}
-     <button className="primary" type="submit" disabled={!supabase||busy}>{busy?'Connecting…':mode==='signin'?'Sign in to SignalWeave':mode==='reset'?'Send recovery link':'Create account'} <span>↗</span></button>
+     <button className="primary" type="submit" disabled={busy||(!supabase&&mode!=='signin')}>{busy?'Connecting…':mode==='signin'?'Sign in to SignalWeave':mode==='reset'?'Send recovery link':'Create account'} <span>↗</span></button>
     </form>
     <div className="switch-mode">{mode==='signin'?'New here?':'Return to your account'} <button onClick={()=>{setMode(mode==='signin'?'signup':'signin');setMessage('');}}>{mode==='signin'?'Create an account':'Sign in'}</button></div>
     {mode==='signin'&&<button className="link-button" onClick={()=>{setMode('reset');setMessage('')}}>Forgot password?</button>}<div className="divider"><span/> OR <span/></div>
